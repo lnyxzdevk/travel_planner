@@ -42,6 +42,10 @@ npm run tauri build      # → src-tauri/target/release/bundle/ 에 TripPlanner.
 - 앱: `src-tauri/` (Rust). 여행 파일 읽기·쓰기, 휴지통, 파일 대화상자, 인쇄를 맡습니다.
 - Windows 설치 파일은 GitHub Actions(`.github/workflows/build.yml`)에서 만듭니다. Actions 탭에서 **build › Run workflow**를 실행하면 결과물이 Artifacts로 올라옵니다.
 
+## 면책
+
+개인 프로젝트라 사용 중 생긴 문제에 책임지지 않습니다. 중요한 예약 정보는 따로 보관하세요.
+
 ## 라이선스
 
 [PolyForm Noncommercial 1.0.0](LICENSE). 개인적·비상업적 용도로는 자유롭게 쓰고 고치고 나눌 수 있지만, 상업적 이용은 허용하지 않습니다.
